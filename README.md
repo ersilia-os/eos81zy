@@ -3,7 +3,7 @@
 Bioactivity prediction of growth inhibition in Enterococcus faecium, trained as binary (active/inactive) classifiers from publicly available data in ChEMBL. Independent models are trained on multiple bioactivity datasets, corresponding to single-point (Inhibition) and dose-response (MIC) assays, among others. A ranking score is provided for each model alongside a combined consensus score.
 
 This model was incorporated on 2026-05-19.
-Last packaged on 2026-11-18.
+Last packaged on 2026-12-06.
 
 ## Information
 ### Identifiers
@@ -51,12 +51,12 @@ Below are the **Output Columns** of the model:
 ### Resource Consumption
 - **Model Size (Mb):** `136`
 - **Environment Size (Mb):** `7954`
-- **Image Size (Mb):** `3934.54`
+- **Image Size (Mb):** `3942.61`
 
 **Computational Performance (seconds):**
-- 10 inputs: `44.29`
-- 100 inputs: `38.15`
-- 10000 inputs: `983.37`
+- 10 inputs: `48.94`
+- 100 inputs: `42.22`
+- 10000 inputs: `1169.37`
 
 ### References
 - **Source Code**: [https://github.com/ersilia-os/chembl-antimicrobial-models](https://github.com/ersilia-os/chembl-antimicrobial-models)
