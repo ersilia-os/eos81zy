@@ -23,7 +23,8 @@ Output:
 Output Dimension: 9
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Enterococcus 
-  faecium from 8 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
+  faecium from 8 ChEMBL-trained sub-models, plus a consensus score weighted by 
+  sub-model performance and training-set size.
 Tag:
   - Gram-positive bacteria
   - ESKAPE
@@ -49,7 +50,7 @@ Docker Architecture:
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos81zy_v6.sif
 Model Size: 136.0
-Environment Size: 7923.0
+Environment Size: 7954.0
 Image Size: 3934.54
 Computational Performance 1: 44.29
 Computational Performance 2: 35.43
